@@ -1,0 +1,11 @@
+activity,location_type,high_risk_rate,n_incidents
+Steel Beam Welding,Exterior Fl 8,0.6153846153846154,26
+Tower Crane Operations,Main Yard Zone 1,0.5909090909090909,22
+Trench Excavation,Basement Zone B,0.5833333333333334,24
+Material Staging,Main Yard Zone 2,0.56,25
+Plumbing Rough-In,Interior Floor 6,0.5555555555555556,27
+Trench Excavation,Basement Zone A,0.5555555555555556,27
+Concrete Pouring,Main Yard Zone 1,0.5517241379310345,29
+Electrical Wiring,Parking Structure Level -1,0.5416666666666666,24
+Tower Crane Operations,Main Yard Zone 2,0.5384615384615384,26
+Concrete Pouring,Parking Structure Level -1,0.5384615384615384,26

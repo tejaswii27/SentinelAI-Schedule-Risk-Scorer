@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+joblib
+scikit-learn
+xgboost
+seaborn
+matplotlib
+requests
+plotly
+fpdf2
+python-dotenv

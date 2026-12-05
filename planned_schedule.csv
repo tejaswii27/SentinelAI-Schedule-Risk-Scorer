@@ -1,0 +1,61 @@
+task_id,schedule_date,activity,location_type,shift_time,planned_notes,crew_size
+TASK-5001,2026-08-08,Roof Waterproofing,Roof Level Section B,Night Shift,"Wet-weather risk flagged for planned membrane work, monitoring surface conditions",2
+TASK-5002,2026-08-08,Concrete Pouring,Basement Zone B,Afternoon Shift,"Pump lines and formwork inspected day prior, no issues flagged",6
+TASK-5003,2026-08-08,Concrete Pouring,Basement Zone A,Morning Shift,Barricades and splash zone signage staged ahead of pour,2
+TASK-5004,2026-08-08,Concrete Pouring,Main Yard Zone 1,Morning Shift,"Pump lines and formwork inspected day prior, no issues flagged",2
+TASK-5005,2026-08-08,HVAC Duct Fitting,Interior Floor 3,Night Shift,Rigging team and lift plan confirmed for planned duct sections,2
+TASK-5006,2026-08-08,Steel Beam Welding,Exterior Fl 8,Night Shift,"Welding curtain inventory short, may leave partial zone exposed",2
+TASK-5007,2026-08-09,Interior Painting,Interior Floor 6,Morning Shift,Stairwell opening near planned work area not yet barricaded,3
+TASK-5008,2026-08-09,Concrete Pouring,Basement Zone A,Afternoon Shift,Barricades and splash zone signage staged ahead of pour,5
+TASK-5009,2026-08-09,Concrete Pouring,Exterior Fl 14,Night Shift,"Pump lines and formwork inspected day prior, no issues flagged",4
+TASK-5010,2026-08-09,Interior Painting,Interior Floor 3,Morning Shift,Ladder levelling checked ahead of ceiling-height work,6
+TASK-5011,2026-08-09,Interior Painting,Interior Floor 6,Afternoon Shift,Ladder levelling checked ahead of ceiling-height work,2
+TASK-5012,2026-08-09,Interior Painting,Interior Floor 3,Night Shift,Ventilation fans and respirators staged for planned solvent-based coats,2
+TASK-5013,2026-08-10,Plumbing Rough-In,Interior Floor 6,Night Shift,Ventilation setup pending for planned solvent-based joint work,6
+TASK-5014,2026-08-10,Concrete Pouring,Main Yard Zone 1,Night Shift,"Pump hose age flagged for review, replacement not yet confirmed",5
+TASK-5015,2026-08-10,HVAC Duct Fitting,Roof Level Section B,Morning Shift,Dust masks and ventilation staged ahead of fitting work,7
+TASK-5016,2026-08-10,Scaffolding Assembly,Exterior Fl 8,Afternoon Shift,"Prior scaffold tag on this bay expired, re-inspection not yet scheduled",6
+TASK-5017,2026-08-10,Tower Crane Operations,Main Yard Zone 2,Afternoon Shift,Radio equipment for crane-banksman comms flagged as unreliable last shift,4
+TASK-5018,2026-08-10,Plumbing Rough-In,Interior Floor 6,Night Shift,"Work area ventilation confirmed active, tools inspected pre-shift",5
+TASK-5019,2026-08-11,Steel Beam Welding,Exterior Fl 14,Afternoon Shift,"Hot work permit approved, combustible materials cleared from work radius",5
+TASK-5020,2026-08-11,Concrete Pouring,Basement Zone A,Night Shift,"Pump lines and formwork inspected day prior, no issues flagged",6
+TASK-5021,2026-08-11,HVAC Duct Fitting,Roof Level Section B,Afternoon Shift,Two-person lift team not yet confirmed for heavier sections,6
+TASK-5022,2026-08-11,Trench Excavation,Main Yard Zone 2,Morning Shift,"Recent rainfall in forecast, soil stability not yet re-assessed",8
+TASK-5023,2026-08-11,Plumbing Rough-In,Basement Zone B,Night Shift,Ventilation setup pending for planned solvent-based joint work,7
+TASK-5024,2026-08-11,Trench Excavation,Basement Zone B,Night Shift,"Crew flagged trench walls as previously unstable, awaiting engineer review",4
+TASK-5025,2026-08-12,Tower Crane Operations,Loading Dock,Night Shift,"Wind forecast borderline for planned lift window, monitoring advised",5
+TASK-5026,2026-08-12,Tower Crane Operations,Loading Dock,Afternoon Shift,"Load chart reviewed, exclusion zone markers placed, banksman assigned",4
+TASK-5027,2026-08-12,Concrete Pouring,Exterior Fl 14,Afternoon Shift,"Pump lines and formwork inspected day prior, no issues flagged",2
+TASK-5028,2026-08-12,Facade Cladding,Exterior Fl 8,Night Shift,Taglines and secondary tie-off points confirmed for panel fixing,3
+TASK-5029,2026-08-12,Concrete Pouring,Main Yard Zone 1,Morning Shift,"Pump hose age flagged for review, replacement not yet confirmed",3
+TASK-5030,2026-08-12,Tower Crane Operations,Main Yard Zone 2,Afternoon Shift,"Planned lift route crosses active pedestrian path, signage not yet placed",3
+TASK-5031,2026-08-13,Material Staging,Main Yard Zone 1,Night Shift,Forklift spotter coverage not yet confirmed for full shift,5
+TASK-5032,2026-08-13,Facade Cladding,Roof Level Section B,Morning Shift,Wind forecast borderline for planned panel lift window,3
+TASK-5033,2026-08-13,Trench Excavation,Basement Zone B,Morning Shift,"Ladder access confirmed within reach, spoil placement plan reviewed",7
+TASK-5034,2026-08-13,Scaffolding Assembly,Exterior Fl 8,Night Shift,"Guardrail stock running low, may need to substitute partial coverage",3
+TASK-5035,2026-08-13,Steel Beam Welding,Roof Level Section A,Morning Shift,"Fire watch assigned, spark shields and extinguisher staged at welding point",5
+TASK-5036,2026-08-13,HVAC Duct Fitting,Interior Floor 3,Night Shift,Barricading beneath planned lift zone not yet placed,4
+TASK-5037,2026-08-14,Concrete Pouring,Exterior Fl 14,Night Shift,Spotter assignment for hose clearing not yet finalized,7
+TASK-5038,2026-08-14,Material Staging,Loading Dock,Night Shift,Planned stack height for incoming pallets exceeds standard guideline,8
+TASK-5039,2026-08-14,HVAC Duct Fitting,Interior Floor 3,Afternoon Shift,Sharp edge guards not yet installed on staged duct sections,5
+TASK-5040,2026-08-14,Plumbing Rough-In,Basement Zone B,Afternoon Shift,Ventilation fan allocation for enclosed rough-in zone still pending,2
+TASK-5041,2026-08-14,Scaffolding Assembly,Exterior Fl 8,Afternoon Shift,"Harness anchor points pre-checked, working platform boards counted and ready",3
+TASK-5042,2026-08-14,Plumbing Rough-In,Basement Zone B,Morning Shift,"Standing wastewater reported in planned work area, not yet addressed",2
+TASK-5043,2026-08-15,Concrete Pouring,Basement Zone A,Night Shift,Barricades and splash zone signage staged ahead of pour,2
+TASK-5044,2026-08-15,Facade Cladding,Roof Level Section B,Morning Shift,"Suspended platform cables inspected morning of shift, rigging certified",8
+TASK-5045,2026-08-15,Steel Beam Welding,Exterior Fl 8,Morning Shift,"Insulation materials stored near planned welding zone, not yet relocated",7
+TASK-5046,2026-08-15,Steel Beam Welding,Roof Level Section A,Afternoon Shift,Fire watch coverage not yet confirmed for the full shift duration,5
+TASK-5047,2026-08-15,Trench Excavation,Basement Zone B,Afternoon Shift,"Recent rainfall in forecast, soil stability not yet re-assessed",5
+TASK-5048,2026-08-15,Tower Crane Operations,Main Yard Zone 2,Morning Shift,"Load chart reviewed, exclusion zone markers placed, banksman assigned",2
+TASK-5049,2026-08-16,Electrical Wiring,Parking Structure Level -1,Afternoon Shift,"Panel schedule shows possible live circuit in work zone, pending confirmation",5
+TASK-5050,2026-08-16,Concrete Pouring,Parking Structure Level -1,Morning Shift,Spotter assignment for hose clearing not yet finalized,3
+TASK-5051,2026-08-16,HVAC Duct Fitting,Interior Floor 3,Night Shift,Dust masks and ventilation staged ahead of fitting work,6
+TASK-5052,2026-08-16,Concrete Pouring,Basement Zone A,Night Shift,Formwork inspection for this pour not yet completed,8
+TASK-5053,2026-08-16,Concrete Pouring,Basement Zone B,Night Shift,Formwork inspection for this pour not yet completed,4
+TASK-5054,2026-08-16,Steel Beam Welding,Exterior Fl 14,Night Shift,"Hot work permit approved, combustible materials cleared from work radius",6
+TASK-5055,2026-08-17,HVAC Duct Fitting,Interior Floor 3,Morning Shift,Two-person lift team not yet confirmed for heavier sections,6
+TASK-5056,2026-08-17,Scaffolding Assembly,Exterior Fl 8,Night Shift,"Guardrail stock running low, may need to substitute partial coverage",8
+TASK-5057,2026-08-17,Scaffolding Assembly,Exterior Fl 8,Afternoon Shift,"Prior scaffold tag on this bay expired, re-inspection not yet scheduled",4
+TASK-5058,2026-08-17,Concrete Pouring,Parking Structure Level -1,Afternoon Shift,"Pump lines and formwork inspected day prior, no issues flagged",5
+TASK-5059,2026-08-17,Scaffolding Assembly,Roof Level Section A,Night Shift,"Ground reported uneven near planned outrigger positions, unconfirmed",4
+TASK-5060,2026-08-17,Trench Excavation,Main Yard Zone 2,Afternoon Shift,"Shoring plan pending supervisor sign-off, trench depth to be confirmed on site",2

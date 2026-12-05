@@ -1,0 +1,5 @@
+severity,train_precision,test_precision,train_recall,test_recall,train_f1,test_f1
+Critical,1.0,0.927,1.0,1.0,1.0,0.962
+High,1.0,0.976,1.0,0.889,1.0,0.93
+Low,1.0,0.919,1.0,1.0,1.0,0.958
+Medium,1.0,1.0,1.0,0.961,1.0,0.98
